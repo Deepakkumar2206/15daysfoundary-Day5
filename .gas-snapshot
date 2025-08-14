@@ -1,0 +1,5 @@
+SimpleStoreGasTest:test_gas_addItem() (gas: 130421)
+SimpleStoreGasTest:test_gas_multiplePurchases() (gas: 229515)
+StoreSnapshotTest:test_snapshot_addItem() (gas: 122123)
+StoreSnapshotTest:test_snapshot_multipleItems() (gas: 308976)
+StoreSnapshotTest:test_snapshot_purchaseItem() (gas: 179318)
