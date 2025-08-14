@@ -1,4 +1,4 @@
-# Day 5 – Gas Reports & Optimization (Foundry)
+# Gas Reports & Optimization (Foundry)
 
 This project demonstrates how to measure and optimize gas usage in Solidity smart contracts using **Foundry**.  
 We compare a **SimpleStore (unoptimized)** contract vs. an **OptimizedStore (optimized)** contract and use Foundry’s **snapshot tool** to track gas savings.
